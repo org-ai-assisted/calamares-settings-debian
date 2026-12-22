@@ -21,7 +21,7 @@ Users can [check the Signing Key](https://www.kicksecure.com/wiki/Signing_Key) f
 2\. Add the APT Signing Key.
 
 ```
-sudo cp ~/derivative.asc /usr/share/keyrings/derivative.asc
+sudo cp derivative.asc /usr/share/keyrings/derivative.asc
 ```
 
 3\. Add the derivative repository.
