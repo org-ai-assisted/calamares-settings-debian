@@ -7,10 +7,16 @@ RELEASE="trixie"
 # Support both dracut and initramfs configurations to avoid substitutions
 # in live-build, see: #1089618
 for path in $KNOWN_MEDIUM_PATHS; do
-    if [ "$(mount | grep $path | cut -f3 -d" ")" = "$path" ]; then
-        MEDIUM_PATH=$path
+    if mount | awk -v p="$path" '$3 == p { f = 1 } END { exit !f }'; then
+        MEDIUM_PATH="$path"
+        break
     fi
 done
+
+if [ -z "$MEDIUM_PATH" ]; then
+    printf '%s\n' "calamares-sources-media: no known live medium mounted" >&2
+    exit 1
+fi
 
 if [ "$1" = "-u" ]; then
     umount $CHROOT/$MEDIUM_PATH
