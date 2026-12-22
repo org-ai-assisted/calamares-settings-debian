@@ -2,5 +2,5 @@
 type:       "job"
 name:       "sources-media-unmount"
 interface:  "process"
-command:    "/usr/sbin/sources-media -u"
-timeout:    600
+command:    "/usr/share/calamares/helpers/calamares-sources-media -u"
+timeout:    1200

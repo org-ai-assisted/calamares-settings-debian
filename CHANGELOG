@@ -1,3 +1,29 @@
+[ 13.0.12 ]
+
+ * Initial Ceratopsian artwork changes
+ * Support for alternate media paths (Debian bug: #1089618)
+
+[ 13.0.11 ]
+
+ * Fix typo in filename
+ * Move scripts to helpers
+
+[ 13.0.10 ]
+
+ * Make script names less generic and namespace under /usr/share/calamares
+   https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1021156
+
+[ 13.0.9 ]
+
+ * Bump minimum storage required to 15G
+   https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1037123
+ * Update copyright years
+ * Fix dconf entry for calamares launcher (fixes launcher on GNOME)
+ * Use trim by default for encrypted media
+   https://bugs.debian.org/cgi-bin/bugreport.cgi?bug=1001192
+ * Use idle cycles to preload calamares binary and libraries
+   for faster startup
+
 [ 13.0.8 ]
 
  * Move lukskeyconfig further up the task chain
@@ -36,7 +62,7 @@
 
 [ 13.0.2 ]
 
- * Fix desktop icon path in add-calamares-desktop-icon 
+ * Fix desktop icon path in add-calamares-desktop-icon
 
 [ 13.0.1 ]
 

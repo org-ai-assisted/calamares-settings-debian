@@ -1,11 +1,79 @@
-calamares-settings-debian (13.0.8-1~bpo12+1) bookworm-backports; urgency=medium
+calamares-settings-debian (13.1.9-1) unstable; urgency=medium
 
-  * Backport to Bookworm. (#1076740)
-    * scripts/sources-final: Specify release as bookworm rather than trixie.
-    * scripts/sources-media: Specify release as bookworm rather than trixie.
-    * debian/control: Depend on Calamares 3.3.8-1 or newer.
+  * New upstream version (local package).
 
- -- Aaron Rainbolt <arraybolt3@ubuntu.com>  Sun, 18 Aug 2024 05:46:20 -0500
+ -- Patrick Schleizer <adrelanos@whonix.org>  Wed, 20 May 2026 21:59:57 +0000
+
+calamares-settings-debian (13.1.8-1) unstable; urgency=medium
+
+  * New upstream version (local package).
+
+ -- Patrick Schleizer <adrelanos@whonix.org>  Sat, 28 Mar 2026 09:41:55 +0000
+
+calamares-settings-debian (13.1.7-1) unstable; urgency=medium
+
+  * New upstream version (local package).
+
+ -- Patrick Schleizer <adrelanos@whonix.org>  Fri, 21 Nov 2025 09:15:57 +0000
+
+calamares-settings-debian (13.1.6-1) unstable; urgency=medium
+
+  * New upstream version (local package).
+
+ -- Patrick Schleizer <adrelanos@whonix.org>  Tue, 02 Sep 2025 15:12:11 +0000
+
+calamares-settings-debian (13.1.5-1) unstable; urgency=medium
+
+  * New upstream version (local package).
+
+ -- Patrick Schleizer <adrelanos@whonix.org>  Tue, 26 Aug 2025 08:52:00 +0000
+
+calamares-settings-debian (13.1.4-1) unstable; urgency=medium
+
+  * New upstream version (local package).
+
+ -- Patrick Schleizer <adrelanos@whonix.org>  Tue, 26 Aug 2025 08:50:20 +0000
+
+calamares-settings-debian (13.1.0-1) unstable; urgency=medium
+
+  * New upstream version (local package).
+
+ -- Patrick Schleizer <adrelanos@whonix.org>  Tue, 26 Aug 2025 08:36:04 +0000
+
+calamares-settings-debian (13.0.13-1) unstable; urgency=medium
+
+  * New upstream relese
+    - Fix support url (Closes: #1109232)
+
+ -- Jonathan Carter <jcc@debian.org>  Sun, 13 Jul 2025 23:52:19 +0200
+
+calamares-settings-debian (13.0.12-2) unstable; urgency=medium
+
+  * Add rsync as a dependency (Closes: #1080188)
+
+ -- Jonathan Carter <jcc@debian.org>  Mon, 06 Jan 2025 12:03:48 +0200
+
+calamares-settings-debian (13.0.12-1) unstable; urgency=medium
+
+  * New upstream release
+    - Includes initial Caretopsia artwork for Trixie
+    - Support more than one value for the media path
+      (Closes: #1089618)
+
+ -- Jonathan Carter <jcc@debian.org>  Fri, 20 Dec 2024 15:01:36 +0200
+
+calamares-settings-debian (13.0.11-1) unstable; urgency=medium
+
+  * New upstream release
+    - Make script names less generic and namespace (Closes: #1021156)
+
+ -- Jonathan Carter <jcc@debian.org>  Fri, 23 Aug 2024 17:48:32 +0200
+
+calamares-settings-debian (13.0.9-1) unstable; urgency=medium
+
+  * New upstream release (Closes: #1037123, #1001192)
+
+ -- Jonathan Carter <jcc@debian.org>  Thu, 22 Aug 2024 18:54:20 +0200
 
 calamares-settings-debian (13.0.8-1) unstable; urgency=medium
 
@@ -96,7 +164,7 @@ calamares-settings-debian (12.0.7-1) unstable; urgency=medium
 
 calamares-settings-debian (12.0.5-2) unstable; urgency=medium
 
-  * Depend on pkexec (Closes: #1033930) 
+  * Depend on pkexec (Closes: #1033930)
 
  -- Jonathan Carter <jcc@debian.org>  Tue, 04 Apr 2023 09:51:03 +0200
 

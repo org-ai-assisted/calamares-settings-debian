@@ -2,5 +2,5 @@
 type:       "job"
 name:       "sources-final"
 interface:  "process"
-command:    "/usr/sbin/sources-final"
-timeout:    600
+command:    "/usr/share/calamares/helpers/calamares-sources-final"
+timeout:    1200
